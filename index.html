@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Yadav — Software Engineer</title>
+    <meta name="description" content="Full-Stack Developer specializing in Next.js, React, and scalable web systems. Currently pursuing B.Tech CSE at IIIT Nagpur.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Noise texture overlay -->
+    <div class="noise"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <span class="nav-logo">Aditya Yadav</span>
+            <ul class="nav-menu">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Stack</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="mailto:adityayadav100c@gmail.com" class="nav-cta">Get in touch ↗</a>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for new projects
+            </div>
+            <h1 class="hero-title">
+                Building software<br>
+                <span class="gradient-text">that scales.</span>
+            </h1>
+            <p class="hero-sub">
+                Full-stack engineer crafting high-performance web apps with Next.js, React, and modern backend systems. 
+                Currently interning at <strong>India Accelerator / Lawyered</strong>, Gurugram.
+            </p>
+            <div class="hero-actions">
+                <a href="#work" class="btn-solid">See my work</a>
+                <a href="https://github.com/adityayadav100c-spec" target="_blank" class="btn-ghost">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                    GitHub
+                </a>
+            </div>
+
+            <!-- Stats row -->
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-val">97.1<span class="stat-accent">%ile</span></span>
+                    <span class="stat-label">JEE Main Percentile</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-val">40<span class="stat-accent">%</span></span>
+                    <span class="stat-label">API Latency Reduction</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-val">90<span class="stat-accent">+</span></span>
+                    <span class="stat-label">Lighthouse Score</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-val">6<span class="stat-accent">+</span></span>
+                    <span class="stat-label">Shipped Projects</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- BMW Visual Banner -->
+        <div class="bmw-banner">
+            <div class="bmw-glow-left"></div>
+            <div class="bmw-glow-right"></div>
+            <img src="bmw.jpg" alt="BMW M4 Neon" class="bmw-img" onerror="this.parentElement.style.display='none'">
+            <div class="bmw-fade-top"></div>
+            <div class="bmw-fade-bottom"></div>
+        </div>
+
+        <!-- Divider -->
+        <div class="section-divider"></div>
+
+        <!-- Work / Projects -->
+        <section class="section" id="work">
+            <div class="section-label">Featured Work</div>
+            <h2 class="section-heading">Things I've built</h2>
+
+            <!-- Featured Project -->
+            <div class="project-featured reveal">
+                <div class="pf-content">
+                    <div class="pf-tag">Internship · India Accelerator</div>
+                    <h3 class="pf-title">Wills24 — Digital Estate Planning</h3>
+                    <p class="pf-desc">
+                        Spearheaded a full-stack digital estate planning platform enabling secure, legally valid will creation. 
+                        Engineered complex multi-step state persistence with React Hook Form + Zod, and implemented PostgreSQL Row-Level Security for absolute data isolation.
+                    </p>
+                    <div class="pf-stack">
+                        <span>Next.js 15</span>
+                        <span>React</span>
+                        <span>SQL</span>
+                        <span>Turbopack</span>
+                    </div>
+                </div>
+                <div class="pf-visual">
+                    <div class="pf-window">
+                        <div class="win-bar">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="win-content">
+                            <div class="win-line w80"></div>
+                            <div class="win-line w60"></div>
+                            <div class="win-line w90"></div>
+                            <div class="win-block"></div>
+                            <div class="win-line w50"></div>
+                            <div class="win-line w70"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="pc-header">
+                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v8.25A2.25 2.25 0 0 0 4.5 16.5h15a2.25 2.25 0 0 0 2.25-2.25V9A2.25 2.25 0 0 0 19.5 6.75h-6.44Z"/></svg>
+                        <span class="pc-num">01</span>
+                    </div>
+                    <h3>Prosper Wealth</h3>
+                    <p>Premium digital wealth management platform. High-performance rendering with integrated lead capture and automated Nodemailer notifications.</p>
+                    <div class="pc-stack"><span>Next.js</span><span>Node.js</span><span>Nodemailer</span></div>
+                </div>
+
+                <div class="project-card reveal delay-1">
+                    <div class="pc-header">
+                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg>
+                        <span class="pc-num">02</span>
+                    </div>
+                    <h3>USB 3P (SecureUsb)</h3>
+                    <p>Self-destructing hardware-level tamper-proof pendrive for high-grade data privacy. Implements Mutex-locking for system-level concurrency.</p>
+                    <div class="pc-stack"><span>Python</span><span>Hardware</span><span>Security</span></div>
+                </div>
+
+                <div class="project-card reveal delay-2">
+                    <div class="pc-header">
+                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5"/></svg>
+                        <span class="pc-num">03</span>
+                    </div>
+                    <h3>Intelligent Network Security</h3>
+                    <p>End-to-end network anomaly classification using SVM, Logistic Regression, Random Forests, and TensorFlow-powered deep anomaly modeling.</p>
+                    <div class="pc-stack"><span>TensorFlow</span><span>Scikit-Learn</span><span>PCA</span></div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="pc-header">
+                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"/></svg>
+                        <span class="pc-num">04</span>
+                    </div>
+                    <h3>LinkMe</h3>
+                    <p>Full-stack bio-link platform with custom profile sharing, JWT/Google OAuth authentication, and tabular PDF export functionality.</p>
+                    <div class="pc-stack"><span>React</span><span>Node.js</span><span>MongoDB</span><span>JWT</span></div>
+                </div>
+
+                <div class="project-card reveal delay-1">
+                    <div class="pc-header">
+                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.375 19.5h17.25m-17.25 0a1.125 1.125 0 0 1-1.125-1.125M3.375 19.5h7.5c.621 0 1.125-.504 1.125-1.125m-9.75 0V5.625m0 12.75v-1.5c0-.621.504-1.125 1.125-1.125m18.375 2.625V5.625m0 12.75c0 .621-.504 1.125-1.125 1.125m1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125m0 3.75h-7.5A1.125 1.125 0 0 1 12 18.375m9.75-12.75c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125m19.5 0v1.5c0 .621-.504 1.125-1.125 1.125M2.25 5.625v1.5c0 .621.504 1.125 1.125 1.125m0 0h17.25m-17.25 0h7.5c.621 0 1.125.504 1.125 1.125M3.375 8.25c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125"/></svg>
+                        <span class="pc-num">05</span>
+                    </div>
+                    <h3>CineApp / ICinema</h3>
+                    <p>MERN stack movie tracking app powered by TMDB API. Discover, bookmark, review, and organize films with a dynamic personal dashboard.</p>
+                    <div class="pc-stack"><span>MongoDB</span><span>Express</span><span>React</span><span>Node</span></div>
+                </div>
+
+                <div class="project-card reveal delay-2">
+                    <div class="pc-header">
+                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
+                        <span class="pc-num">06</span>
+                    </div>
+                    <h3>Study Lens</h3>
+                    <p>Smart study companion with AI-enhanced content summarization and personalized learning pathways. Built for efficiency-first student workflows.</p>
+                    <div class="pc-stack"><span>React</span><span>AI/ML</span><span>Node.js</span></div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- About + Experience -->
+        <section class="section" id="about">
+            <div class="section-label">Background</div>
+            <h2 class="section-heading">About me</h2>
+
+            <div class="about-layout">
+                <div class="about-left reveal">
+                    <p>I'm a software engineering student at <strong>IIIT Nagpur</strong>, graduating in 2026. I build full-stack products end-to-end — from architecture to deployment.</p>
+                    <p>Currently interning at <strong>India Accelerator / Lawyered</strong> where I manage the full dev lifecycle of legal-tech platforms, implement enterprise security patterns, and optimize frontend performance for 90+ Lighthouse scores.</p>
+                    <p>Outside engineering, I'm a motorcycle enthusiast, football &amp; cricket buff, and occasional competitive programmer on LeetCode and CodeChef.</p>
+                    <div class="about-links">
+                        <a href="https://www.linkedin.com/in/aditya-yadav-1b2b512aa/" target="_blank" class="about-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+                            LinkedIn
+                        </a>
+                        <a href="https://github.com/adityayadav100c-spec" target="_blank" class="about-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="about-right">
+                    <!-- Timeline -->
+                    <div class="timeline reveal delay-1">
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">Jan 2026 — Present</span>
+                                <h4>Software Engineering Intern</h4>
+                                <p>India Accelerator / Lawyered, Gurugram</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">2022 — 2026</span>
+                                <h4>B.Tech Computer Science &amp; Engineering</h4>
+                                <p>Indian Institute of Information Technology, Nagpur</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">2022</span>
+                                <h4>JEE Main — 97.175 Percentile</h4>
+                                <p>AIR 25,650 out of 1M+ candidates. Qualified JEE Advanced.</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">2022</span>
+                                <h4>Class 12th — PCM</h4>
+                                <p>RPS International School Sec 89, Gurugram, Haryana, India</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-dot"></div>
+                            <div class="tl-content">
+                                <span class="tl-date">2020</span>
+                                <h4>Class 10th — Matriculation</h4>
+                                <p>Rao Pahlad Singh Public School, Rewari, Haryana, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Skills -->
+        <section class="section" id="skills">
+            <div class="section-label">Tech Stack</div>
+            <h2 class="section-heading">What I work with</h2>
+
+            <div class="skills-layout">
+                <div class="skill-group reveal">
+                    <h3 class="sg-label">Frontend</h3>
+                    <div class="sg-items">
+                        <div class="skill-pill">Next.js</div>
+                        <div class="skill-pill">React</div>
+                        <div class="skill-pill">TypeScript</div>
+                        <div class="skill-pill">Vue.js</div>
+                        <div class="skill-pill">AngularJS</div>
+                        <div class="skill-pill">Tailwind CSS</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal delay-1">
+                    <h3 class="sg-label">Backend</h3>
+                    <div class="sg-items">
+                        <div class="skill-pill">Node.js</div>
+                        <div class="skill-pill">Express</div>
+                        <div class="skill-pill">FastAPI</div>
+                        <div class="skill-pill">Spring Boot</div>
+                        <div class="skill-pill">.NET</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal delay-2">
+                    <h3 class="sg-label">Database &amp; Cloud</h3>
+                    <div class="sg-items">
+                        <div class="skill-pill">SQL / PostgreSQL</div>
+                        <div class="skill-pill">MongoDB</div>
+                        <div class="skill-pill">MySQL</div>
+                        <div class="skill-pill">Prisma</div>
+                        <div class="skill-pill">AWS</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal">
+                    <h3 class="sg-label">Languages</h3>
+                    <div class="sg-items">
+                        <div class="skill-pill">C++</div>
+                        <div class="skill-pill">Python</div>
+                        <div class="skill-pill">Java</div>
+                        <div class="skill-pill">JavaScript</div>
+                        <div class="skill-pill">C#</div>
+                        <div class="skill-pill">F#</div>
+                    </div>
+                </div>
+                <div class="skill-group reveal delay-1">
+                    <h3 class="sg-label">AI &amp; ML</h3>
+                    <div class="sg-items">
+                        <div class="skill-pill">TensorFlow</div>
+                        <div class="skill-pill">Scikit-Learn</div>
+                        <div class="skill-pill">RAG Pipelines</div>
+                        <div class="skill-pill">Gen AI</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <!-- Contact -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-inner reveal">
+                <div class="section-label">Contact</div>
+                <h2 class="contact-heading">Let's work together.</h2>
+                <p class="contact-sub">Open to internships, freelance projects, and collaborations. Drop me a message.</p>
+                <a href="mailto:adityayadav100c@gmail.com" class="btn-solid btn-lg">adityayadav100c@gmail.com ↗</a>
+                <div class="social-row">
+                    <a href="https://github.com/adityayadav100c-spec" target="_blank">GitHub</a>
+                    <span>·</span>
+                    <a href="https://www.linkedin.com/in/aditya-yadav-1b2b512aa/" target="_blank">LinkedIn</a>
+                    <span>·</span>
+                    <a href="tel:+918570001438">+91 8570001438</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <span>© 2026 Aditya Yadav</span>
+        <span>IIIT Nagpur · Gurugram, India</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
