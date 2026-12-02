@@ -1,355 +1,557 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aditya Yadav — Software Engineer</title>
-    <meta name="description" content="Full-Stack Developer specializing in Next.js, React, and scalable web systems. Currently pursuing B.Tech CSE at IIIT Nagpur.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d27">
+  <title>Aditya Yadav | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Noise texture overlay -->
-    <div class="noise"></div>
 
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="nav-inner">
-            <span class="nav-logo">Aditya Yadav</span>
-            <ul class="nav-menu">
-                <li><a href="#work">Work</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Stack</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <a href="mailto:adityayadav100c@gmail.com" class="nav-cta">Get in touch ↗</a>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#certifications">Certifications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <p class="eyebrow">HELLO, I'M</p>
+      <h1>Aditya<br><span>Yadav</span></h1>
+      <h2>Software Developer</h2>
+      <p class="intro">
+        I build modern web applications, scalable software systems
+        and intelligent digital experiences using full-stack
+        technologies and AI.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">Get a project</a>
+        <a href="#about" class="btn-outline">My resume</a>
+      </div>
+    </div>
+
+    <div class="hero-photo-area">
+      <div class="photo-ring"></div>
+      <div class="photo-circle">
+        <img src="profile.jpg" alt="Aditya Yadav"
+             onerror="this.style.display='none';this.parentElement.classList.add('photo-placeholder')">
+        <span class="photo-initial">AY</span>
+      </div>
+      <span class="hero-decoration decoration-left">&lt;/&gt;</span>
+      <span class="hero-decoration decoration-right">&lt;/&gt;</span>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY STRIP -->
+  <section class="tech-strip">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>JavaScript</span>
+    <span>Node.js</span>
+    <span>React</span>
+    <span>Git</span>
+    <span>GitHub</span>
+    <span>Next.js</span>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about-section section" id="about">
+
+    <div class="services">
+      <div class="service-item">
+        <span class="service-icon">⌘</span>
+        <div>
+          <h3>Website Development</h3>
+          <p>Modern & responsive web applications</p>
         </div>
-    </nav>
+      </div>
 
-    <main>
-
-        <!-- Hero -->
-        <section class="hero" id="home">
-            <div class="hero-badge">
-                <span class="badge-dot"></span>
-                Available for new projects
-            </div>
-            <h1 class="hero-title">
-                Building software<br>
-                <span class="gradient-text">that scales.</span>
-            </h1>
-            <p class="hero-sub">
-                Full-stack engineer crafting high-performance web apps with Next.js, React, and modern backend systems. 
-                Currently interning at <strong>India Accelerator / Lawyered</strong>, Gurugram.
-            </p>
-            <div class="hero-actions">
-                <a href="#work" class="btn-solid">See my work</a>
-                <a href="https://github.com/adityayadav100c-spec" target="_blank" class="btn-ghost">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                    GitHub
-                </a>
-            </div>
-
-            <!-- Stats row -->
-            <div class="hero-stats">
-                <div class="stat">
-                    <span class="stat-val">97.1<span class="stat-accent">%ile</span></span>
-                    <span class="stat-label">JEE Main Percentile</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-val">40<span class="stat-accent">%</span></span>
-                    <span class="stat-label">API Latency Reduction</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-val">90<span class="stat-accent">+</span></span>
-                    <span class="stat-label">Lighthouse Score</span>
-                </div>
-                <div class="stat-divider"></div>
-                <div class="stat">
-                    <span class="stat-val">6<span class="stat-accent">+</span></span>
-                    <span class="stat-label">Shipped Projects</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- BMW Visual Banner -->
-        <div class="bmw-banner">
-            <div class="bmw-glow-left"></div>
-            <div class="bmw-glow-right"></div>
-            <img src="bmw.jpg" alt="BMW M4 Neon" class="bmw-img" onerror="this.parentElement.style.display='none'">
-            <div class="bmw-fade-top"></div>
-            <div class="bmw-fade-bottom"></div>
+      <div class="service-item">
+        <span class="service-icon">▣</span>
+        <div>
+          <h3>App Development</h3>
+          <p>Scalable software & backend systems</p>
         </div>
+      </div>
 
-        <!-- Divider -->
-        <div class="section-divider"></div>
+      <div class="service-item">
+        <span class="service-icon">◈</span>
+        <div>
+          <h3>AI & Data Solutions</h3>
+          <p>Intelligent applications & automation</p>
+        </div>
+      </div>
 
-        <!-- Work / Projects -->
-        <section class="section" id="work">
-            <div class="section-label">Featured Work</div>
-            <h2 class="section-heading">Things I've built</h2>
+      <div class="service-item">
+        <span class="service-icon">⌘</span>
+        <div>
+          <h3>Cloud & Deployment</h3>
+          <p>Deployment, infrastructure & DevOps</p>
+        </div>
+      </div>
+    </div>
 
-            <!-- Featured Project -->
-            <div class="project-featured reveal">
-                <div class="pf-content">
-                    <div class="pf-tag">Internship · India Accelerator</div>
-                    <h3 class="pf-title">Wills24 — Digital Estate Planning</h3>
-                    <p class="pf-desc">
-                        Spearheaded a full-stack digital estate planning platform enabling secure, legally valid will creation. 
-                        Engineered complex multi-step state persistence with React Hook Form + Zod, and implemented PostgreSQL Row-Level Security for absolute data isolation.
-                    </p>
-                    <div class="pf-stack">
-                        <span>Next.js 15</span>
-                        <span>React</span>
-                        <span>SQL</span>
-                        <span>Turbopack</span>
-                    </div>
-                </div>
-                <div class="pf-visual">
-                    <div class="pf-window">
-                        <div class="win-bar">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <div class="win-content">
-                            <div class="win-line w80"></div>
-                            <div class="win-line w60"></div>
-                            <div class="win-line w90"></div>
-                            <div class="win-block"></div>
-                            <div class="win-line w50"></div>
-                            <div class="win-line w70"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <div class="about-content">
+      <p class="eyebrow">ABOUT ME</p>
+      <h2>Software Developer</h2>
+      <p>
+        I'm Aditya Yadav, a Computer Science graduate from IIIT Nagpur.
+        I enjoy building useful products and solving real-world
+        engineering problems through technology.
+      </p>
+      <p>
+        My experience includes enterprise software, full-stack
+        development, real-time attendance systems, data analytics
+        and AI-powered applications.
+      </p>
 
-            <!-- Projects Grid -->
-            <div class="projects-grid">
-                <div class="project-card reveal">
-                    <div class="pc-header">
-                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v8.25A2.25 2.25 0 0 0 4.5 16.5h15a2.25 2.25 0 0 0 2.25-2.25V9A2.25 2.25 0 0 0 19.5 6.75h-6.44Z"/></svg>
-                        <span class="pc-num">01</span>
-                    </div>
-                    <h3>Prosper Wealth</h3>
-                    <p>Premium digital wealth management platform. High-performance rendering with integrated lead capture and automated Nodemailer notifications.</p>
-                    <div class="pc-stack"><span>Next.js</span><span>Node.js</span><span>Nodemailer</span></div>
-                </div>
+      <div class="stats">
+        <div class="stat">
+          <strong>10<span>+</span></strong>
+          <small>Projects & Experiments</small>
+        </div>
+        <div class="stat">
+          <strong>40<span>%</span></strong>
+          <small>API Latency Reduction</small>
+        </div>
+        <div class="stat">
+          <strong>97<span>%</span></strong>
+          <small>JEE Main Percentile</small>
+        </div>
+      </div>
+    </div>
 
-                <div class="project-card reveal delay-1">
-                    <div class="pc-header">
-                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"/></svg>
-                        <span class="pc-num">02</span>
-                    </div>
-                    <h3>USB 3P (SecureUsb)</h3>
-                    <p>Self-destructing hardware-level tamper-proof pendrive for high-grade data privacy. Implements Mutex-locking for system-level concurrency.</p>
-                    <div class="pc-stack"><span>Python</span><span>Hardware</span><span>Security</span></div>
-                </div>
+  </section>
 
-                <div class="project-card reveal delay-2">
-                    <div class="pc-header">
-                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.75 3v11.25A2.25 2.25 0 0 0 6 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0 1 18 16.5h-2.25m-7.5 0h7.5m-7.5 0-1 3m8.5-3 1 3m0 0 .5 1.5m-.5-1.5h-9.5m0 0-.5 1.5"/></svg>
-                        <span class="pc-num">03</span>
-                    </div>
-                    <h3>Intelligent Network Security</h3>
-                    <p>End-to-end network anomaly classification using SVM, Logistic Regression, Random Forests, and TensorFlow-powered deep anomaly modeling.</p>
-                    <div class="pc-stack"><span>TensorFlow</span><span>Scikit-Learn</span><span>PCA</span></div>
-                </div>
 
-                <div class="project-card reveal">
-                    <div class="pc-header">
-                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"/></svg>
-                        <span class="pc-num">04</span>
-                    </div>
-                    <h3>LinkMe</h3>
-                    <p>Full-stack bio-link platform with custom profile sharing, JWT/Google OAuth authentication, and tabular PDF export functionality.</p>
-                    <div class="pc-stack"><span>React</span><span>Node.js</span><span>MongoDB</span><span>JWT</span></div>
-                </div>
+<!-- SKILLS -->
+<section class="skills-section section" id="skills">
+  <div class="section-title">
+    <p class="eyebrow">MY TECHNICAL EXPERTISE</p>
+    <h2>Skills & <span>Technologies</span></h2>
+    <p>Technologies and tools I use to build intelligent digital products.</p>
+  </div>
 
-                <div class="project-card reveal delay-1">
-                    <div class="pc-header">
-                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.375 19.5h17.25m-17.25 0a1.125 1.125 0 0 1-1.125-1.125M3.375 19.5h7.5c.621 0 1.125-.504 1.125-1.125m-9.75 0V5.625m0 12.75v-1.5c0-.621.504-1.125 1.125-1.125m18.375 2.625V5.625m0 12.75c0 .621-.504 1.125-1.125 1.125m1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125m0 3.75h-7.5A1.125 1.125 0 0 1 12 18.375m9.75-12.75c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125m19.5 0v1.5c0 .621-.504 1.125-1.125 1.125M2.25 5.625v1.5c0 .621.504 1.125 1.125 1.125m0 0h17.25m-17.25 0h7.5c.621 0 1.125.504 1.125 1.125M3.375 8.25c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125h17.25c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125"/></svg>
-                        <span class="pc-num">05</span>
-                    </div>
-                    <h3>CineApp / ICinema</h3>
-                    <p>MERN stack movie tracking app powered by TMDB API. Discover, bookmark, review, and organize films with a dynamic personal dashboard.</p>
-                    <div class="pc-stack"><span>MongoDB</span><span>Express</span><span>React</span><span>Node</span></div>
-                </div>
+  <div class="skills-grid">
 
-                <div class="project-card reveal delay-2">
-                    <div class="pc-header">
-                        <svg class="pc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg>
-                        <span class="pc-num">06</span>
-                    </div>
-                    <h3>Study Lens</h3>
-                    <p>Smart study companion with AI-enhanced content summarization and personalized learning pathways. Built for efficiency-first student workflows.</p>
-                    <div class="pc-stack"><span>React</span><span>AI/ML</span><span>Node.js</span></div>
-                </div>
-            </div>
-        </section>
+    <div class="skill-card">
+      <h3>AI / ML & Generative AI</h3>
+      <p>Generative AI · LLMs · RAG Pipelines · AI Agents · Embeddings · Vector Databases · Prompt Engineering · Fine-tuning · NLP · Machine Learning · Deep Learning · Anomaly Detection · Feature Engineering · Model Training & Evaluation · Explainable AI · Responsible AI</p>
+    </div>
 
-        <div class="section-divider"></div>
+    <div class="skill-card">
+      <h3>LLM Tooling</h3>
+      <p>LangChain · OpenAI API · Hugging Face · Llama 3 · Model Context Protocol (MCP) · LLMOps · MLOps · Gradio</p>
+    </div>
 
-        <!-- About + Experience -->
-        <section class="section" id="about">
-            <div class="section-label">Background</div>
-            <h2 class="section-heading">About me</h2>
+    <div class="skill-card">
+      <h3>AI Frameworks & Libraries</h3>
+      <p>TensorFlow · PyTorch · Scikit-Learn · SHAP · LIME · NLTK · spaCy</p>
+    </div>
 
-            <div class="about-layout">
-                <div class="about-left reveal">
-                    <p>I'm a software engineering student at <strong>IIIT Nagpur</strong>, graduating in 2026. I build full-stack products end-to-end — from architecture to deployment.</p>
-                    <p>Currently interning at <strong>India Accelerator / Lawyered</strong> where I manage the full dev lifecycle of legal-tech platforms, implement enterprise security patterns, and optimize frontend performance for 90+ Lighthouse scores.</p>
-                    <p>Outside engineering, I'm a motorcycle enthusiast, football &amp; cricket buff, and occasional competitive programmer on LeetCode and CodeChef.</p>
-                    <div class="about-links">
-                        <a href="https://www.linkedin.com/in/aditya-yadav-1b2b512aa/" target="_blank" class="about-link">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-                            LinkedIn
-                        </a>
-                        <a href="https://github.com/adityayadav100c-spec" target="_blank" class="about-link">
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                            GitHub
-                        </a>
-                    </div>
-                </div>
-                <div class="about-right">
-                    <!-- Timeline -->
-                    <div class="timeline reveal delay-1">
-                        <div class="tl-item">
-                            <div class="tl-dot"></div>
-                            <div class="tl-content">
-                                <span class="tl-date">Jan 2026 — Present</span>
-                                <h4>Software Engineering Intern</h4>
-                                <p>India Accelerator / Lawyered, Gurugram</p>
-                            </div>
-                        </div>
-                        <div class="tl-item">
-                            <div class="tl-dot"></div>
-                            <div class="tl-content">
-                                <span class="tl-date">2022 — 2026</span>
-                                <h4>B.Tech Computer Science &amp; Engineering</h4>
-                                <p>Indian Institute of Information Technology, Nagpur</p>
-                            </div>
-                        </div>
-                        <div class="tl-item">
-                            <div class="tl-dot"></div>
-                            <div class="tl-content">
-                                <span class="tl-date">2022</span>
-                                <h4>JEE Main — 97.175 Percentile</h4>
-                                <p>AIR 25,650 out of 1M+ candidates. Qualified JEE Advanced.</p>
-                            </div>
-                        </div>
-                        <div class="tl-item">
-                            <div class="tl-dot"></div>
-                            <div class="tl-content">
-                                <span class="tl-date">2022</span>
-                                <h4>Class 12th — PCM</h4>
-                                <p>RPS International School Sec 89, Gurugram, Haryana, India</p>
-                            </div>
-                        </div>
-                        <div class="tl-item">
-                            <div class="tl-dot"></div>
-                            <div class="tl-content">
-                                <span class="tl-date">2020</span>
-                                <h4>Class 10th — Matriculation</h4>
-                                <p>Rao Pahlad Singh Public School, Rewari, Haryana, India</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <div class="skill-card">
+      <h3>Model Architectures</h3>
+      <p>Transformers · CNNs · RNNs · LSTMs · GRUs · GANs · Word2Vec · PEFT · LoRA · QLoRA</p>
+    </div>
 
-        <div class="section-divider"></div>
+    <div class="skill-card">
+      <h3>Data Engineering</h3>
+      <p>PostgreSQL · Supabase · Prisma ORM · Data Modeling · Data Pipelines · Data Preprocessing · Schema Migrations · Row-Level Security · Reporting & Analytics · REST APIs · GraphQL</p>
+    </div>
 
-        <!-- Skills -->
-        <section class="section" id="skills">
-            <div class="section-label">Tech Stack</div>
-            <h2 class="section-heading">What I work with</h2>
+    <div class="skill-card">
+      <h3>Data Analytics</h3>
+      <p>SQL · Advanced Excel · Power BI · Data Visualization · Matplotlib</p>
+    </div>
 
-            <div class="skills-layout">
-                <div class="skill-group reveal">
-                    <h3 class="sg-label">Frontend</h3>
-                    <div class="sg-items">
-                        <div class="skill-pill">Next.js</div>
-                        <div class="skill-pill">React</div>
-                        <div class="skill-pill">TypeScript</div>
-                        <div class="skill-pill">Vue.js</div>
-                        <div class="skill-pill">AngularJS</div>
-                        <div class="skill-pill">Tailwind CSS</div>
-                    </div>
-                </div>
-                <div class="skill-group reveal delay-1">
-                    <h3 class="sg-label">Backend</h3>
-                    <div class="sg-items">
-                        <div class="skill-pill">Node.js</div>
-                        <div class="skill-pill">Express</div>
-                        <div class="skill-pill">FastAPI</div>
-                        <div class="skill-pill">Spring Boot</div>
-                        <div class="skill-pill">.NET</div>
-                    </div>
-                </div>
-                <div class="skill-group reveal delay-2">
-                    <h3 class="sg-label">Database &amp; Cloud</h3>
-                    <div class="sg-items">
-                        <div class="skill-pill">SQL / PostgreSQL</div>
-                        <div class="skill-pill">MongoDB</div>
-                        <div class="skill-pill">MySQL</div>
-                        <div class="skill-pill">Prisma</div>
-                        <div class="skill-pill">AWS</div>
-                    </div>
-                </div>
-                <div class="skill-group reveal">
-                    <h3 class="sg-label">Languages</h3>
-                    <div class="sg-items">
-                        <div class="skill-pill">C++</div>
-                        <div class="skill-pill">Python</div>
-                        <div class="skill-pill">Java</div>
-                        <div class="skill-pill">JavaScript</div>
-                        <div class="skill-pill">C#</div>
-                        <div class="skill-pill">F#</div>
-                    </div>
-                </div>
-                <div class="skill-group reveal delay-1">
-                    <h3 class="sg-label">AI &amp; ML</h3>
-                    <div class="sg-items">
-                        <div class="skill-pill">TensorFlow</div>
-                        <div class="skill-pill">Scikit-Learn</div>
-                        <div class="skill-pill">RAG Pipelines</div>
-                        <div class="skill-pill">Gen AI</div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <div class="skill-card">
+      <h3>Programming Languages</h3>
+      <p>Python · SQL · JavaScript · TypeScript · Java · Swift</p>
+    </div>
 
-        <div class="section-divider"></div>
+    <div class="skill-card">
+      <h3>Frameworks & Libraries</h3>
+      <p>Next.js · React.js · Node.js · Express.js · Vue.js · FastAPI · Django · Spring Boot · Tailwind CSS · Framer Motion</p>
+    </div>
 
-        <!-- Contact -->
-        <section class="section contact-section" id="contact">
-            <div class="contact-inner reveal">
-                <div class="section-label">Contact</div>
-                <h2 class="contact-heading">Let's work together.</h2>
-                <p class="contact-sub">Open to internships, freelance projects, and collaborations. Drop me a message.</p>
-                <a href="mailto:adityayadav100c@gmail.com" class="btn-solid btn-lg">adityayadav100c@gmail.com ↗</a>
-                <div class="social-row">
-                    <a href="https://github.com/adityayadav100c-spec" target="_blank">GitHub</a>
-                    <span>·</span>
-                    <a href="https://www.linkedin.com/in/aditya-yadav-1b2b512aa/" target="_blank">LinkedIn</a>
-                    <span>·</span>
-                    <a href="tel:+918570001438">+91 8570001438</a>
-                </div>
-            </div>
-        </section>
+    <div class="skill-card">
+      <h3>Databases & Cloud</h3>
+      <p>PostgreSQL · MySQL · Supabase · MongoDB · Redis · AWS S3 · AWS EC2</p>
+    </div>
 
-    </main>
+    <div class="skill-card">
+      <h3>Deployment & DevOps</h3>
+      <p>PM2 · Linux · Linode · Docker · Kubernetes · Git · CI/CD · Vercel · Jenkins · Postman · Cluster Mode · Zero-Downtime Reload · Monitoring · Log Management</p>
+    </div>
 
-    <footer>
-        <span>© 2026 Aditya Yadav</span>
-        <span>IIIT Nagpur · Gurugram, India</span>
-    </footer>
+    <div class="skill-card">
+      <h3>Testing & Engineering</h3>
+      <p>pytest · unittest · Modular Python · Version Control</p>
+    </div>
 
-    <script src="script.js"></script>
+    <div class="skill-card">
+      <h3>Core Computer Science</h3>
+      <p>Data Structures & Algorithms · Dynamic Programming</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CERTIFICATIONS -->
+<section class="certifications section" id="certifications">
+  <div class="section-title">
+    <p class="eyebrow">CONTINUOUS LEARNING</p>
+    <h2>Certifications & <span>Coursework</span></h2>
+    <p>Professional learning, technical certifications and ongoing specializations.</p>
+  </div>
+
+  <div class="cert-list">
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">HCL GUVI</span>
+        <span class="cert-date">NOV 2026</span>
+      </div>
+      <h3>Python, Data Visualisation & MySQL</h3>
+      <p>Build Power BI Dashboards with Python Data Visualisation Project; Data Visualisation with Matplotlib Using Python; MySQL Complete Course – SQL Database Management for Beginners; Python Programming Zero to Hero Complete Python Bootcamp; Introduction to Programming Using Python.</p>
+    </article>
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">HOUSE OF EDTECH</span>
+        <span class="cert-date">NOV 2026</span>
+      </div>
+      <h3>AI Tools Workshop Certificate</h3>
+      <p>Workshop focused on AI tools and their practical applications.</p>
+    </article>
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">DATACAMP</span>
+        <span class="cert-status">IN PROGRESS</span>
+      </div>
+      <h3>Associate AI Engineer for Data Scientists</h3>
+      <p>scikit-learn · PyTorch · Hugging Face · Explainable AI · Llama 3 · MLOps · pytest</p>
+    </article>
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">DATACAMP</span>
+        <span class="cert-status">IN PROGRESS</span>
+      </div>
+      <h3>AI Application Development</h3>
+      <p>OpenAI API · Prompt Engineering · Embeddings · Pinecone · LangChain · LLMOps · MCP</p>
+    </article>
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">COURSERA</span>
+        <span class="cert-status">IN PROGRESS</span>
+      </div>
+      <h3>Generative AI Engineering with LLMs</h3>
+      <p>Transformers · Fine-tuning · LoRA · QLoRA · RLHF · RAG · AI Agents</p>
+    </article>
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">NVIDIA DEEP LEARNING INSTITUTE</span>
+        <span class="cert-date">OCT 2025</span>
+      </div>
+      <h3>Building LLM Applications With Prompt Engineering</h3>
+      <p>Prompt templates · LangChain workflows · Llama 3.1 via NVIDIA NIM · Streaming · Tool-using LLM Agents</p>
+    </article>
+
+    <article class="cert-card">
+      <div class="cert-top">
+        <span class="cert-provider">IIIT NAGPUR · DEPARTMENT OF CSE</span>
+        <span class="cert-date">JAN 2024</span>
+      </div>
+      <h3>Python: Basic & Advanced</h3>
+      <p>Completed a two-week certification course in Python programming.</p>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ACHIEVEMENTS -->
+<section class="achievements section" id="achievements">
+  <div class="section-title">
+    <p class="eyebrow">MILESTONES</p>
+    <h2>Achievements & <span>Recognition</span></h2>
+  </div>
+
+  <div class="achievement-grid">
+
+    <div class="achievement-card">
+      <span class="achievement-icon">🏆</span>
+      <h3>JEE Main</h3>
+      <strong>97.175 Percentile</strong>
+      <p>AIR 25,650 among 1M+ candidates.</p>
+    </div>
+
+    <div class="achievement-card">
+      <span class="achievement-icon">🎓</span>
+      <h3>JEE Advanced</h3>
+      <strong>Qualified</strong>
+      <p>Qualified with a score of 80.</p>
+    </div>
+
+    <div class="achievement-card">
+      <span class="achievement-icon">🚀</span>
+      <h3>Gen-A-Thon</h3>
+      <strong>Hackathon Finalist</strong>
+      <p>IIIT Nagpur hackathon finalist.</p>
+    </div>
+
+    <div class="achievement-card">
+      <span class="achievement-icon">⌨</span>
+      <h3>Competitive Programming</h3>
+      <strong>Active Participant</strong>
+      <p>LeetCode and CodeChef.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- EXTRA CURRICULAR -->
+<section class="activities section" id="activities">
+  <div class="section-title">
+    <p class="eyebrow">BEYOND THE CODE</p>
+    <h2>Leadership & <span>Activities</span></h2>
+  </div>
+
+  <div class="activity-list">
+
+    <article class="activity-card">
+      <span class="activity-number">01</span>
+      <div>
+        <h3>ELEVATE Club · IIIT Nagpur</h3>
+        <p>Worked as a Full-Stack Developer building internal tools and as an ML Team member. Organized Gen-A-Thon Hackathon, sponsored by APPXBUILD and KOED, with participation from VIT, SRM and other colleges.</p>
+      </div>
+    </article>
+
+    <article class="activity-card">
+      <span class="activity-number">02</span>
+      <div>
+        <h3>CRISPR Research Club · IIIT Nagpur</h3>
+        <p>Core Member. Contributed to computational research projects and peer collaboration.</p>
+      </div>
+    </article>
+
+    <article class="activity-card">
+      <span class="activity-number">03</span>
+      <div>
+        <h3>Class Representative & Student Placement Cell</h3>
+        <p>Coordinated academic updates for 100+ students and managed placement operations and company coordination.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+  
+<section class="projects section" id="projects">
+  <div class="section-title">
+    <p class="eyebrow">MY WORK & EXPERIMENTS</p>
+    <h2>All My <span>Projects</span></h2>
+    <p>Explore my work, experiments and open-source projects on GitHub.</p>
+  </div>
+
+  <div class="project-grid">
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/Trace-Cloud" target="_blank" rel="noopener">
+      <div class="project-number">01</div><div class="project-symbol">☁</div>
+      <h3>Trace Cloud</h3><p>Cloud-focused development project.</p><div class="project-tags">GitHub ↗</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/mcp-postgres-readonly" target="_blank" rel="noopener">
+      <div class="project-number">02</div><div class="project-symbol">▤</div>
+      <h3>MCP PostgreSQL Readonly</h3><p>Read-only PostgreSQL integration project.</p><div class="project-tags">MCP · PostgreSQL</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/multi-input-ocr-classifier" target="_blank" rel="noopener">
+      <div class="project-number">03</div><div class="project-symbol">⌕</div>
+      <h3>Multi Input OCR Classifier</h3><p>OCR and document classification.</p><div class="project-tags">Python · OCR · ML</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/ai-trip-planner" target="_blank" rel="noopener">
+      <div class="project-number">04</div><div class="project-symbol">✈</div>
+      <h3>AI Trip Planner</h3><p>AI-powered travel planning application.</p><div class="project-tags">AI · Web Development</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/llm-review-analysis" target="_blank" rel="noopener">
+      <div class="project-number">05</div><div class="project-symbol">✧</div>
+      <h3>LLM Review Analysis</h3><p>Review analysis using large language models.</p><div class="project-tags">LLM · NLP</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/semantic-review-topics" target="_blank" rel="noopener">
+      <div class="project-number">06</div><div class="project-symbol">◎</div>
+      <h3>Semantic Review Topics</h3><p>Semantic analysis and topic extraction.</p><div class="project-tags">NLP · Semantic Search</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/rag-qa-bot" target="_blank" rel="noopener">
+      <div class="project-number">07</div><div class="project-symbol">◈</div>
+      <h3>RAG Q&amp;A Bot</h3><p>Question answering with retrieval-augmented generation.</p><div class="project-tags">RAG · LLM · Python</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/website-and-it-dashboard" target="_blank" rel="noopener">
+      <div class="project-number">08</div><div class="project-symbol">▦</div>
+      <h3>Website &amp; IT Dashboard</h3><p>Dashboard and website development project.</p><div class="project-tags">Web · Dashboard</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/CECUBE-ATTENDANCE-SYSTEM" target="_blank" rel="noopener">
+      <div class="project-number">09</div><div class="project-symbol">◷</div>
+      <h3>CECUBE Attendance System</h3><p>Attendance management and employee tracking system.</p><div class="project-tags">Attendance · Software</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/react-dashboard" target="_blank" rel="noopener">
+      <div class="project-number">10</div><div class="project-symbol">▥</div>
+      <h3>React Dashboard</h3><p>Dashboard interface built with React.</p><div class="project-tags">React · JavaScript</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/portfolio" target="_blank" rel="noopener">
+      <div class="project-number">11</div><div class="project-symbol">◫</div>
+      <h3>Portfolio</h3><p>Personal developer portfolio website.</p><div class="project-tags">HTML · CSS · JavaScript</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/.NET-MVC-APP-basic-front-end" target="_blank" rel="noopener">
+      <div class="project-number">12</div><div class="project-symbol">⌘</div>
+      <h3>.NET MVC App</h3><p>Basic front-end application using .NET MVC.</p><div class="project-tags">.NET · MVC</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/studylens" target="_blank" rel="noopener">
+      <div class="project-number">13</div><div class="project-symbol">▣</div>
+      <h3>StudyLens</h3><p>Student-focused application project.</p><div class="project-tags">JavaScript · Education</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/Info-me-" target="_blank" rel="noopener">
+      <div class="project-number">14</div><div class="project-symbol">ⓘ</div>
+      <h3>Info Me</h3><p>Personal information and web project.</p><div class="project-tags">Web Development</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/ForestFire-Detection" target="_blank" rel="noopener">
+      <div class="project-number">15</div><div class="project-symbol">♨</div>
+      <h3>Forest Fire Detection</h3><p>Forest fire detection project.</p><div class="project-tags">Machine Learning · CSS</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/wills-24" target="_blank" rel="noopener">
+      <div class="project-number">16</div><div class="project-symbol">⚖</div>
+      <h3>Wills24</h3><p>Digital estate planning and online will creation platform.</p><div class="project-tags">Full Stack · Legal Tech</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/wills24-frontend" target="_blank" rel="noopener">
+      <div class="project-number">17</div><div class="project-symbol">▧</div>
+      <h3>Wills24 Frontend</h3><p>Frontend implementation for Wills24.</p><div class="project-tags">Frontend · Web</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/chatbot" target="_blank" rel="noopener">
+      <div class="project-number">18</div><div class="project-symbol">◉</div>
+      <h3>Chatbot</h3><p>Conversational chatbot application.</p><div class="project-tags">JavaScript · AI</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/icinema" target="_blank" rel="noopener">
+      <div class="project-number">19</div><div class="project-symbol">▶</div>
+      <h3>iCinema</h3><p>Movie discovery and tracking application.</p><div class="project-tags">Web · TMDB</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/tic-tac-toe-game" target="_blank" rel="noopener">
+      <div class="project-number">20</div><div class="project-symbol">✕</div>
+      <h3>Tic Tac Toe Game</h3><p>Interactive browser-based game.</p><div class="project-tags">JavaScript · Game</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/case-dashboard" target="_blank" rel="noopener">
+      <div class="project-number">21</div><div class="project-symbol">▤</div>
+      <h3>Case Dashboard</h3><p>Case management and dashboard project.</p><div class="project-tags">Dashboard · Web</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/intelligent-network-security-system" target="_blank" rel="noopener">
+      <div class="project-number">22</div><div class="project-symbol">⌁</div>
+      <h3>Intelligent Network Security</h3><p>Intelligent network security system.</p><div class="project-tags">AI · Cybersecurity</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec/google-colab-bda" target="_blank" rel="noopener">
+      <div class="project-number">23</div><div class="project-symbol">◉</div>
+      <h3>Google Colab BDA</h3><p>Big data analytics experiments and notebooks.</p><div class="project-tags">Python · Data Analytics</div>
+    </a>
+
+    <a class="project-card" href="https://github.com/adityayadav100c-spec" target="_blank" rel="noopener">
+      <div class="project-number">24</div><div class="project-symbol">⌘</div>
+      <h3>More Projects</h3><p>Explore additional repositories and experiments on my GitHub profile.</p><div class="project-tags">View GitHub ↗</div>
+    </a>
+
+  </div>
+
+  <div class="all-projects-link">
+    <a class="btn-outline" href="https://github.com/adityayadav100c-spec?tab=repositories" target="_blank" rel="noopener">
+      Explore All GitHub Repositories ↗
+    </a>
+  </div>
+</section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience section">
+    <p class="eyebrow">MY JOURNEY</p>
+    <h2>Experience &amp; Education</h2>
+
+    <div class="experience-list">
+      <div class="experience-item">
+        <span>2026 — PRESENT</span>
+        <div><h3>Software Engineer</h3><p>CECUBE Engineering India</p></div>
+      </div>
+      <div class="experience-item">
+        <span>2025 — PRESENT</span>
+        <div><h3>Data Analyst · Part-time</h3><p>Arihant Air Ambulance</p></div>
+      </div>
+      <div class="experience-item">
+        <span>JAN — JUN 2026</span>
+        <div><h3>Software Engineering Intern</h3><p>India Accelerator / Lawyered</p></div>
+      </div>
+      <div class="experience-item">
+        <span>2022 — 2026</span>
+        <div><h3>B.Tech Computer Science</h3><p>IIIT Nagpur</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <p class="eyebrow">HAVE A PROJECT IN MIND?</p>
+    <h2>Let's work<br><span>together.</span></h2>
+    <p>Let's connect and build something meaningful.</p>
+    <a class="btn-primary" href="mailto:adityayadavwork88@gmail.com">
+      Get in touch ↗
+    </a>
+
+    <div class="social-links">
+      <a href="https://github.com/adityayadav100c-spec" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/aditya-yadav-1b2b512aa/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="tel:+918570001438">Phone ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <span>Aditya Yadav</span>
+  <span>© 2026 · Designed & Developed with care</span>
+</footer>
+
+<script src="script.js"></script>
 </body>
 </html>
